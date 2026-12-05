@@ -1,0 +1,5 @@
+* Magit
+if magit-status cannot find the .git directory in windows then you need to add the directory which contains the .git directory
+to the safe directories
+
+git config --global --add safe.directory C:/Users/Tristan/.config/helheim-emacs

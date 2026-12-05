@@ -1,6 +1,16 @@
 #+TITLE: TOPIC
 #+STARTUP: overview
 
+* Text Rendering
+If you are using Bilinear filtering and you see the outlines of the squares around the glyphs then you
+need more padding in the Font Atlas.
+
+Make sure all your glyphs are aligned to even pixels, that is all the padding you need.
+
+Bilinear texture filtering works with 2x2 pixel squares, so your texture atlases should be aligned to even pixels so that no two textures overlap the same block.
+
+If you use compressed textures, you need to align to compression block size instead.
+
 * Inbox
 ** My airplane was jittering.  This was due to writing to the Uniform
 Buffer Object before the vkWaitForFences call so I was memcpy to
