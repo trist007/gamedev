@@ -1,0 +1,47 @@
+* Dired keybindings
+  Navigation
+
+  n / p (or C-n / C-p): next / previous line
+  RET or f: open file or directory
+  o: open in another window
+  C-o: open in another window without switching to it
+  v: view file read-only (q to quit)
+  ^: go up to the parent directory
+  < / >: previous / next directory line
+  j: jump to a file by name
+  g: refresh the listing
+  C-s: go to file
+
+  Marking
+
+  m: mark file
+  u: unmark
+  U: unmark all
+  t: toggle marks
+  % m: mark by regexp
+  * /: mark all directories
+  * .: mark by extension
+
+  File operations (act on marked files, or the current file if none are marked)
+
+  C: copy
+  R: rename or move
+  D: delete immediately
+  d: flag for deletion, then x to execute the deletions
+  +: create a directory
+  M: chmod
+  Z: compress or uncompress
+  ! or &: run a shell command on the file(s)
+  % R: rename by regexp
+  % C: copy by regexp
+
+  Display and misc
+
+  s: toggle sort by name or date
+  (: hide or show details
+  i: insert subdirectory listing inline ($ collapses it)
+  C-x C-q: wdired mode, which makes the buffer editable so you can rename files by editing the text (C-c C-c to commit)
+  Q: query-replace in marked files
+  A: regexp search across marked files
+  q: quit
+  
