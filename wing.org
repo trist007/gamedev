@@ -20,6 +20,7 @@ Wing Gameplay TODOs [5/100] [5%]
 - [ ] vulkan renderer drawline should have its own buffers not sharing with 3d pipeline
 
 - [ ] combine 2D and Text pipelines for gauges and UI text
+- [ ] when plane hits valley wall make a sound like a metal chink from star wars when light sabers hit metal
 - [ ] define the pushconstant struct for each pipeline in vk_engine.h so that it matches what is in the shader
 - [ ] learn HLSL to make shaders for d3d11
 - [ ] implement doxygen for every function, if you don't understand function rework it until you do, then write the doxygen documentation to seal it

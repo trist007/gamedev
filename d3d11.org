@@ -1,6 +1,20 @@
 #+TITLE: TOPIC
 #+STARTUP: overview
 
+* SamplerStates
+Point vs linear, which to use?
+
+The filter decides what happens when a texture sample lands between texel centers:
+
+Point returns the nearest texel with no blending. Use it when you want exact values or hard pixel edges:
+Pixel art or bitmap fonts drawn at integer scale.
+Textures used as data (lookup tables, ID maps, anything where blended values would be meaningless).
+Texels mapping 1:1 to screen pixels.
+
+Linear blends the 4 nearest texels (trilinear also blends between mip levels). Use it whenever the texture is scaled, rotated, or minified, which covers most things:
+Photos and albedo/normal/roughness maps.
+Your rotated gauge texture.
+SDF text, which needs linear. The distance field only works because it's interpolated smoothly, and fwidth plus smoothstep assume that. A point sampler gives jagged, broken edges.
 * Inbox
 **Text from a SDF font atlas was smudgey and hard to read
 the solution was to increase the pixel_dist_scale
