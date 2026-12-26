@@ -1,56 +1,56 @@
 * Inbox
 [2026-08-12 Wed 20:45]
-Wing Gameplay TODOs [5/100] [5%]
-- [ ] work on the d3d11 side to replace IMGUI with microUI
-- [ ] work on the linux / x11 side of removing SDL and IMGUI and implementing microUI
+Wing Gameplay TODOs [14/112] [12%]
+- [X] work on the d3d11 side to replace IMGUI with microUI
+- [X] work on the linux / x11 side of removing SDL and IMGUI and implementing microUI
 - [ ] rudder
 - [ ] flaps
+- [ ] airbrake
+- [ ] boosters
+- [ ] dark tunnel with headlights
+- [ ] water in cave
+- [ ] contrails on wingtips if high gs
 - [ ] scale (may not be necessary)
 - [X] even out gear and bay
-- [ ] random world generator
-- [ ] cave glb
+- [X] random world generator
+- [X] cave glb
 - [X] usaf logo remove and make the area dirty like surrounding
+
 - [ ] retro boosters to majorly slow you down
 - [ ] in flyby camera mode have different wind flyby noise based on how fast you are flying by
-- [ ] airbrake
 - [ ] add booleans in renderers to see which pipelines will be used (not needed yet)
   so that not all will have memory buffers allocated
 - [X] clean up vulkan init
 - [ ] add pipelines to renderers to drawCircle
 - [ ] vulkan renderer drawline should have its own buffers not sharing with 3d pipeline
-
-- [ ] dark tunnel with headlights
-- [ ] water in cave
 - [ ] define the pushconstant struct for each pipeline in vk_engine.h so that it matches what is in the shader
 - [ ] learn HLSL to make shaders for d3d11
 - [ ] implement doxygen for every function, if you don't understand function rework it until you do, then write the doxygen documentation to seal it
 - [ ] understand and streamline d3d_engine.c
-- [ ] will use Catmull Rom spline for player intended flight path then random terrain generation outside(fault formation, midpoint displacement, perlin noise)
+- [X] will use Catmull Rom spline for player intended flight path then random terrain generation outside(fault formation, midpoint displacement, perlin noise)
 - [ ] update errors to show __LINE__ and __FILE__ for better errors
 - [ ] prop placement replace json with MeshTableEntry struct for file path of meshes(props) and PropPlacement struct with mesh_id and a transform that contains world coords so at compile time they are checked instead of a json file being parsed at runtime ie in initGame
 - [ ] document the graphics APIs with the common pipelines
-- [ ] implement fortune-cookie for random quote on doom emacs dashboard
+- [X] implement fortune-cookie for random quote on doom emacs dashboard
 - [ ] like laying a river on a map using procedural code use that for the underground tunnel
-- [ ] for making tunnels under the terrain use a sine function or some wave function to give you that flow
+- [X] for making tunnels under the terrain use a sine function or some wave function to give you that flow
 - [ ] implement a level using triangle normals instead of vertex normals for lighting for a cool paranormal interdimensional effect
 - [ ] switch from radians to turns for a performance gain as per Casey Muratori's paper Turns are Better than Radians
 - [ ] add a component where the origin of a mesh can snap to the bone of another mesh
 - [ ] sound effects for a hint of triumph or a hint of defeat like indy infernal machine
 - [ ] explosive barrels that can be shot to explode and open new areas
 - [ ] use microui for logging in game in a gui window as you play
-- [ ] replaced HandmadeMath with cglm
 - [ ] write a PNG parser
 - [ ] include a getVersion function for both sitcha and platano for debugging so we know which version had the bug
       if (Version != SITCHA_VERSION) stderr
 - [ ] run pvs-studio, pc-lint(visual studio), cpp-check, clang-tidy and cl.exe /analyze for static analysis
 - [ ] look into shadow maps to start implementing shadow maps easier to land if you can see your shadow
 - [X] cloc for checking lines of code
-- [ ] finish build-tcc for quicker iteration as raddbg will eventually support dwarf debug
 - [ ] add wayland support to platano
 - [X] microui to replace cimgui
 - [ ] snapshot to reload state snapshot of volative ram into save.bin
 - [ ] Software Rendering for portability
-- [ ] OS Platform layer for portability
+- [X] OS Platform layer for portability
 - [ ] portability - chars at least 8 bits, int at least 16 bits, shorts have to be 16 bits, longs 32 bits
       no limits.h
 - [ ] C89 for portability
@@ -71,8 +71,6 @@ Wing Gameplay TODOs [5/100] [5%]
 - [ ] have heavy climb where player needs powerful engine to progress
 - [ ] wind sound
 - [ ] sound changes when entering cave
-- [ ] flaps
-- [ ] airbrake
 - [ ] fire torches on sides of walls with noise loud enough to hear surround
 - [ ] break plane into pieces each with glb to pop off if damaged
 - [ ] Wheel noise while on ground
@@ -98,7 +96,6 @@ Wing Gameplay TODOs [5/100] [5%]
 - [ ] area 51 level
 - [ ] find nessie level
 - [ ] bermuda triangle level green fog
-- [ ] contrails on wingtips if high gs
 - [ ] flyby camera view with dopper effect
 - [ ] grand canyon level with ancient egyptian ruins underneath
 - [ ] mysterious island west of ireland that only appears at a certain time
@@ -107,10 +104,9 @@ Wing Gameplay TODOs [5/100] [5%]
 - [ ] feeling of progression in terms of aerodynamic performance
 - [ ] blowing up building gente flying
 - [ ] have a bag to put nodes in so you can use them else where on the map
-- [ ] implement procedural world building
+- [X] implement procedural world building
 - [ ] sound effects for placement and deletion of nodes
 - [ ] maybe some momentum and options menu in editor
-- [ ] replace stb_truetype and stb_image with slug($1500) does not work with cimgui, but will look nice
 - [ ] use memcpy if memory does not overlap, use memmove if memory overlaps
 - [ ] what are light maps
 - [ ] finish off control surfaces

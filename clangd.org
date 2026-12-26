@@ -1,0 +1,9 @@
+* clangd user settings (can use absolute path)
+  macOS: ~/Library/Preferences/clangd/config.yaml
+  Linux: ~/.config/clangd/config.yaml
+  Windows: %LOCALAPPDATA%\clangd\config.yaml
+  
+  (project .clangd ~/dev/wing/.clangd cannot do absolute path)
+
+* Troubleshooting if any clangd errors
+  clangd --check=/Users/trist007/dev/wing/wing/code/common/sound.h 2>&1 | rg 'Generic fallback'
